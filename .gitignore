@@ -1,0 +1,8 @@
+/mqsim/build/
+/mqsim/MQSim
+/mqsim/MQSim.exe
+
+/runs/
+__pycache__/
+*.pyc
+~$*.xlsx
